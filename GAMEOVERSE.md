@@ -2,7 +2,10 @@
 
 Upstream: `github.com/javiergcim/MakeUpUltraFast` (LGPL-3.0), released on Modrinth as
 `makeup-ultra-fast-shaders`. `origin` fetches upstream; its push URL is deliberately invalid.
-Branch `gameoverse`, based on upstream `fed6d05` ("Version 9.6", rebased 2026-10-24; 9.6 reorganised the option
+Branch `gameoverse`, based on upstream `dba8392` ("Version 9.6b", rebased 2026-12-17 with no conflicts; upstream's
+9.6a/9.6b touch 14 files: Voxy GLSL type fixes, Iris TAA uniform, block.properties typos, translations; the 9.6-based
+branch is kept as `backup-9.6-gameoverse`. Zip name stays `MakeUp-UltraFast-9.6.zip` so selections carry over. Before
+that `fed6d05` ("Version 9.6", rebased 2026-10-24; 9.6 reorganised the option
 screens, so our `GO_MOD_*` settings were re-added to its Compatibility screen; the 9.5g-based branch is kept as
 `backup-9.5g-gameoverse`). Before that `ad2d932` ("Version 9.5g", rebased 2026-10-04 from `f10f8e0` "Version 9.5f"; before that, 2026-09-27, from
 `e0c2e06` "Version 9.5e", which was identical file for file to the 9.5e zip we shipped before
